@@ -1,0 +1,9 @@
+package com.report.repo;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.report.entity.CitizenPlan;
+
+public interface CitizenPlanRepository extends JpaRepository<CitizenPlan, Integer> {
+
+}
